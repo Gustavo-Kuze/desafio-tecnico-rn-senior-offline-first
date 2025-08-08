@@ -77,10 +77,10 @@ export type Note = {
 
 ## Entregáveis
 
-- Repositório público no GitHub com:
+- Abrir uma Pull Request neste repositório com:
     - `README` (setup, decisões, como trocar idioma, scripts)
     - Script para rodar: `yarn && yarn start` (Expo)
-    - GIF curto mostrando: criar nota com imagens → ver na lista → editar
+    - (Opcional) GIF curto mostrando: criar nota com imagens → ver na lista → editar
     - Cobertura mínima de testes no domínio/validação (exibir resultado)
 
 Tempo estimado: até 1 dia (4–8h). Foque na qualidade do fluxo principal.
